@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # ChronoTrack
 
@@ -63,3 +64,7 @@ Generated charts are saved in visualization/.
 Madhav Vats
 
 B.Tech CSE - Data Science
+=======
+# Python-Capstone
+ChronoTrack GUI Based App.
+>>>>>>> 95ecb1a80e37880ed972e5537b1ac9cd18f2d23d
