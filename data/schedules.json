@@ -1,0 +1,18 @@
+
+[
+    {
+        "title": "Python Practice",
+        "time": "10:00",
+        "duration": 60
+    },
+    {
+        "title": "Project Work",
+        "time": "14:00",
+        "duration": 90
+    },
+    {
+        "title": "SQL Revision",
+        "time": "17:00",
+        "duration": 45
+    }
+]
